@@ -1,0 +1,4 @@
+[project]
+name = "cewok"
+version = "0.1.0"
+description = "cewok - address dedupe for email addresses and headers, in Python"
